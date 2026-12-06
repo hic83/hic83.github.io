@@ -99,7 +99,7 @@ https://arca.live/b/atelier2/168427181
 
 ----
 
-### 一条不在后宫END
+### Harem Ending #2
 
 * **Load#04**
 * 다음 - 이치죠에게 말한다
